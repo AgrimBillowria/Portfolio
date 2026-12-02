@@ -8,7 +8,7 @@ export const Services = () => {
         },
         {
             title: "Automation",
-            tags: ["[ n8n ]", "[ MAKE / ZAPIER ]", "[ BROWSW EXTENSIONS ]", "[ LLM-CHAINED PIPELINES ]"]
+            tags: ["[ n8n ]", "[ MAKE / ZAPIER ]", "[ BROWSER EXTENSIONS ]", "[ LLM-CHAINED PIPELINES ]"]
         },
         {
             title: "Engineering",

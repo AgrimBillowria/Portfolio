@@ -77,7 +77,7 @@ export const Hero = () => {
                         >
                             <div className="rounded-full overflow-hidden w-36 h-36 sm:w-44 sm:h-44 md:w-48 md:h-48 lg:w-56 lg:h-56 xl:w-64 xl:h-64 bg-[#1A1A1A]">
                                 <img
-                                    src="/Professional Picture/profile_new.jpg"
+                                    src={`${import.meta.env.BASE_URL}Professional Picture/profile_new.jpg`}
                                     alt="Agrim Billowria — Professional Photo"
                                     className="w-full h-full object-cover object-center"
                                     loading="eager"
@@ -136,7 +136,7 @@ export const Hero = () => {
                         <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-[#D32F2F]"></span>
                     </span>
                     <span className="text-[10px] md:text-xs font-bold tracking-[0.2em] md:tracking-[0.25em] uppercase text-[#666666]">
-                        Available for new projects — Feb 2026
+                        Available for new projects
                     </span>
                 </div>
 

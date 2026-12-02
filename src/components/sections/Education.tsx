@@ -11,7 +11,7 @@ export const Education = () => {
             score: "CGPA: 6.9",
             highlights: [
                 "Focus on algorithms, neural networks, and prompt engineering.",
-                "Active in local AI hackathons and open-source contributions."
+                "Building n8n + LLM automation projects alongside coursework."
             ]
         },
         {

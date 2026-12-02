@@ -8,19 +8,19 @@ export const Certificates = () => {
             title: "Computational Theory: Language Principle & Finite Automata Theory",
             issuer: "Infosys",
             date: "Aug 2025",
-            link: "/CER/1-bb1c07a1-c1dc-45aa-8a74-028c11385629.pdf"
+            link: `${import.meta.env.BASE_URL}CER/1-bb1c07a1-c1dc-45aa-8a74-028c11385629.pdf`
         },
         {
             title: "Build Generative AI Apps and Solutions with No-Code Tools",
             issuer: "Udemy",
             date: "Apr 2025",
-            link: "/CER/2nd.pdf"
+            link: `${import.meta.env.BASE_URL}CER/2nd.pdf`
         },
         {
             title: "Master Generative AI & Generative AI tools (ChatGPT & more)",
             issuer: "Udemy",
             date: "Nov 2023",
-            link: "/CER/3rd.pdf"
+            link: `${import.meta.env.BASE_URL}CER/3rd.pdf`
         }
     ];
 

@@ -1,5 +1,5 @@
 import { useScrollReveal } from '../../hooks/useScrollReveal';
-import { Star, Code2, Zap, Users } from 'lucide-react';
+import { Code2, Users } from 'lucide-react';
 
 export const Achievements = () => {
     const revealRef = useScrollReveal<HTMLDivElement>(0.1);
@@ -13,25 +13,11 @@ export const Achievements = () => {
             date: "2024 – Present"
         },
         {
-            title: "Autonomous Agent Architect",
-            description: "Developed and deployed specialized AI agents that handle end-to-end task execution for complex business workflows.",
-            category: "Engineering",
-            icon: <Zap className="w-8 h-8 md:w-10 md:h-10 text-accent-primary" strokeWidth={1.5} />,
-            date: "Nov 2025"
-        },
-        {
-            title: "Top 10 - Global Prompt Engineering Challenge",
-            description: "Ranked among the top 10 out of 5,000+ participants globally for advanced LLM instruction tuning.",
-            category: "Competition",
-            icon: <Star className="w-8 h-8 md:w-10 md:h-10 text-accent-primary" strokeWidth={1.5} />,
-            date: "Jul 2025"
-        },
-        {
-            title: "Open Source Contributor: n8n / LangChain",
-            description: "Successfully merged core features into industry-leading automation frameworks to optimize node performance.",
-            category: "Open Source",
+            title: "Shipped Features to a Live App on Google Play & App Store",
+            description: "Contributed features to the Donut Mall mobile app, now live on Android and iOS, using AI-assisted development with Claude Code, Antigravity and Codex.",
+            category: "Shipped Product",
             icon: <Code2 className="w-8 h-8 md:w-10 md:h-10 text-accent-primary" strokeWidth={1.5} />,
-            date: "May 2025"
+            date: "2026"
         }
     ];
 

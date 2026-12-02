@@ -34,7 +34,7 @@ const useScramble = (target: string, startDelay = 300) => {
                     return;
                 }
 
-                progressRef.current += 0.08;
+                progressRef.current += 0.16;
                 frameRef.current = requestAnimationFrame(animate);
             };
 
@@ -51,7 +51,9 @@ const useScramble = (target: string, startDelay = 300) => {
 };
 
 export const Preloader = () => {
-    const [shouldUnmount, setShouldUnmount] = useState(false);
+    const [shouldUnmount, setShouldUnmount] = useState(
+        () => sessionStorage.getItem("preloaderSeen") === "1" || matchMedia("(prefers-reduced-motion: reduce)").matches
+    );
     const [isComplete, setIsComplete] = useState(false);
 
     const { text: firstName, done: firstDone } = useScramble("AGRIM", 300);
@@ -63,8 +65,9 @@ export const Preloader = () => {
             const t = setTimeout(() => {
                 setIsComplete(true);
                 // Extend unmount time to allow the full cinematic exit anim to play
-                setTimeout(() => setShouldUnmount(true), 1500);
-            }, 400);
+                sessionStorage.setItem("preloaderSeen", "1");
+                setTimeout(() => setShouldUnmount(true), 1200);
+            }, 200);
             return () => clearTimeout(t);
         }
     }, [firstDone, lastDone]);

@@ -16,47 +16,35 @@ export const Projects = () => {
         },
         {
             isImageBlock: true,
-            imageSrc: "/projects/donutapp_preview.png",
+            imageSrc: `${import.meta.env.BASE_URL}projects/donutapp_preview.webp`,
             imageLabel: "Donut App Official Web Platform (donutapp.in)"
         },
         {
             name: "Resume Classifier",
             year: "2024",
-            type: "ML & AGENTIC AI",
-            description: "Automated high-scale recruitment screening by architecting a custom LLM agent pipeline that ranks 1,000+ candidates with 98% alignment to job descriptions.",
+            type: "MACHINE LEARNING & AUTOMATION",
+            description: "Flask + scikit-learn app that screens resumes as IT / non-IT with a confidence score (TF-IDF + Random Forest, trained on 301 resumes), OCR for scanned PDFs, and an n8n webhook that routes each verdict onward.",
             link: "https://resume-classifier.netlify.app/",
             isImageBlock: false
         },
         {
             isImageBlock: true,
-            imageSrc: "/projects/resume_classifier.png",
+            imageSrc: `${import.meta.env.BASE_URL}projects/resume_classifier.webp`,
             imageLabel: "Resume Classifier AI Interface"
         },
         {
-            name: "Autonomous SaaS",
+            name: "Telegram Meeting Scheduler",
             year: "2025",
-            type: "MULTI-AGENT SYSTEM",
-            description: "Engineered a collaborative agent swarm that reduced initial product discovery time by 70% using specialized LLM chains for UI/UX strategy and DB schema generation.",
-            link: "https://github.com/agrimbillowria/autonomous-saas",
+            type: "n8n & AI AGENT",
+            description: "Message a Telegram bot in plain language and a Gemini-powered n8n agent parses the request into structured fields, books the meeting on Google Calendar, and replies with the link.",
+            link: "https://github.com/AgrimBillowria/-Meeting-Automation-System-with-n8n-Telegram-Bot",
             isImageBlock: false
         },
         {
             isImageBlock: true,
-            imageSrc: "https://images.unsplash.com/photo-1677442136019-21780ecad995?q=80&w=1200&fit=crop",
-            imageLabel: "AI Automation Workflow"
-        },
-        {
-            name: "Enterprise Workflow",
-            year: "2024",
-            type: "BUSINESS AUTOMATION",
-            description: "Architected end-to-end n8n pipelines for a FinTech scale-up, automating 40+ manual hours per week of KYC and data reconciliation tasks.",
-            link: "https://github.com/agrimbillowria/ai-workflow-automation",
-            isImageBlock: false
-        },
-        {
-            isImageBlock: true,
-            imageSrc: "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?q=80&w=1200&fit=crop",
-            imageLabel: "AI Agent Network"
+            imageSrc: `${import.meta.env.BASE_URL}projects/meeting_workflow.svg`,
+            imageLabel: "The n8n workflow from the repo",
+            contain: true
         }
     ];
 
@@ -122,7 +110,7 @@ export const Projects = () => {
                                     src={project.imageSrc}
                                     alt={project.imageLabel}
                                     onLoad={() => setLoadedImages((prev: Record<number, boolean>) => ({ ...prev, [index]: true }))}
-                                    className={`w-full h-full object-cover object-top transition-all duration-700 group-hover:scale-105 ${
+                                    className={`w-full h-full ${project.contain ? 'object-contain' : 'object-cover object-top'} transition-all duration-700 group-hover:scale-105 ${
                                         loadedImages[index] ? 'opacity-100' : 'opacity-0'
                                     }`}
                                 />

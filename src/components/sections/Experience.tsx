@@ -18,6 +18,14 @@ export const Experience = () => {
                     link: "https://donutapp.in"
                 },
                 {
+                    title: "Donut Mall Mobile App (Android & iOS)",
+                    desc: "Contributed to the Donut Mall mobile app, shipping new features through AI-assisted development with Claude Code, Antigravity and Codex.",
+                    stores: [
+                        { label: "Google Play", url: "https://play.google.com/store/apps/details?id=com.donutmall.app" },
+                        { label: "App Store", url: "https://apps.apple.com/in/app/donut-mall-1000-stores-1app/id6830057968" }
+                    ]
+                },
+                {
                     title: "Campaign & Deal Upload Portal Automation",
                     desc: "Designed end-to-end web automation and script pipelines to automate uploading and managing promotional campaigns/deals into internal/partner portals, eliminating manual ingestion hours."
                 },
@@ -26,7 +34,7 @@ export const Experience = () => {
                     desc: "Automated CSV parsing, payload validation, and batch API deal syncing across multiple merchant networks with robust error logging."
                 }
             ],
-            tech: ["Astro.js", "TypeScript", "Tailwind CSS", "Web Automation", "API Integration", "Python / Node.js"]
+            tech: ["Astro.js", "TypeScript", "Tailwind CSS", "Web Automation", "API Integration", "Python / Node.js", "Claude Code", "Antigravity", "Codex"]
         }
     ];
 
@@ -102,7 +110,7 @@ export const Experience = () => {
                             </p>
 
                             {/* Highlights List */}
-                            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
+                            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-10">
                                 {exp.highlights.map((h, i) => (
                                     <div
                                         key={i}
@@ -127,6 +135,21 @@ export const Experience = () => {
                                         <p className="text-xs md:text-sm text-bg-primary/70 leading-relaxed font-medium">
                                             {h.desc}
                                         </p>
+                                        {h.stores && (
+                                            <div className="flex flex-wrap gap-2 mt-4">
+                                                {h.stores.map((s) => (
+                                                    <a
+                                                        key={s.url}
+                                                        href={s.url}
+                                                        target="_blank"
+                                                        rel="noopener noreferrer"
+                                                        className="text-[10px] font-bold tracking-[0.15em] uppercase border border-accent-primary/60 px-3 py-1 text-accent-primary hover:bg-accent-primary hover:text-bg-primary transition-colors"
+                                                    >
+                                                        {s.label} ↗
+                                                    </a>
+                                                ))}
+                                            </div>
+                                        )}
                                     </div>
                                 ))}
                             </div>

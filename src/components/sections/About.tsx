@@ -118,10 +118,10 @@ const FlowFieldCanvas = () => {
 
 // ─── Stats ────────────────────────────────────────────────────────────────────
 const stats = [
-    { number: "3+", label: "Years Engineering" },
-    { number: "15+", label: "Agents Deployed" },
-    { number: "50+", label: "Automations Built" },
-    { number: "10K+", label: "Docs Processed" },
+    { number: "2", label: "Live Products Shipped" },
+    { number: "1", label: "Industry Internship" },
+    { number: "3", label: "Public n8n / ML Projects" },
+    { number: "2027", label: "B.Tech AI & ML" },
 ];
 
 // ─── Component ────────────────────────────────────────────────────────────────
@@ -144,16 +144,6 @@ export const About = () => {
                     </span>
                 </div>
 
-                <div className="px-5 md:px-12 py-12 md:py-24 border-b border-bg-primary/10">
-                    <p className="max-w-5xl text-[7.5vw] sm:text-[6.5vw] md:text-[4.5vw] lg:text-[3.5vw] font-black uppercase leading-[1.05] tracking-[-0.03em] md:tracking-[-0.04em] font-display">
-                        I build systems that{" "}
-                        <span className="italic font-black text-accent-primary">
-                            think,
-                        </span>{" "}
-                        plan, and execute — <span className="text-accent-primary">without being told twice.</span>
-                    </p>
-                </div>
-
                 {/* ── Portrait + Bio Block ─────────────────────────────── */}
                 <div className="w-full grid grid-cols-1 md:grid-cols-2 border-b border-bg-primary/10">
                     {/* Left — Photo */}
@@ -166,7 +156,7 @@ export const About = () => {
 
                         {/* Image */}
                         <img
-                            src="/Professional%20Picture/profile_new.jpg"
+                            src={`${import.meta.env.BASE_URL}Professional%20Picture/profile_new.jpg`}
                             alt="Agrim Billowria — Agentic AI Engineer"
                             className="about-portrait absolute w-[135%] h-[135%] object-cover object-[15%_15%] transition-all duration-700 -left-[20%] -top-[12%] group-hover:scale-105"
                         />
@@ -201,28 +191,17 @@ export const About = () => {
                             </span>
 
                             <p className="text-base md:text-lg lg:text-xl leading-[1.6] md:leading-[1.7] font-medium text-bg-primary/80 max-w-xl text-left text-pretty">
-                                I'm <span className="text-bg-primary font-bold">Agrim Billowria</span> — an Agentic AI Engineer passionate about building autonomous systems that don't just follow instructions but{" "}
-                                <span className="text-accent-primary italic font-bold">think for themselves.</span>{" "}
-                                From multi-agent orchestration to end-to-end business automation, I design intelligent pipelines that scale, adapt, and execute with zero hand-holding.
+                                I'm <span className="text-bg-primary font-bold">Agrim Billowria</span>, a B.Tech CSE (AI &amp; ML) student at Lovely Professional University, graduating in 2027.
+                                At INRDeals I built the Donut App web platform in Astro.js and{" "}
+                                <span className="text-accent-primary font-bold">shipped features to its Android and iOS apps.</span>{" "}
+                                Outside work I build n8n + LLM automations, like a Telegram bot that books my meetings, and I use Claude Code and Codex to ship faster.
                             </p>
-
-                            {/* Discipline tags */}
-                            <div className="flex flex-wrap gap-2">
-                                {["Agentic AI", "LLM Engineering", "Automation", "Multi-Agent Systems", "n8n / LangChain", "Local AI Infra"].map((tag) => (
-                                    <span
-                                        key={tag}
-                                        className="text-[9px] md:text-[10px] font-bold tracking-[0.15em] uppercase border border-bg-primary/35 px-2.5 py-1.5 text-bg-primary/70 hover:bg-bg-primary hover:text-[#1A1A1A] transition-all duration-200 cursor-default"
-                                    >
-                                        {tag}
-                                    </span>
-                                ))}
-                            </div>
                         </div>
 
                         {/* Actions & Availability */}
                         <div className="flex flex-col sm:flex-row items-start sm:items-center gap-6 sm:gap-8 border-t border-bg-primary/10 pt-6">
                             <a 
-                                href="/CV/agrim_fomated%20cV.pdf" 
+                                href={`${import.meta.env.BASE_URL}CV/Agrim_Billowria_CV.pdf`} 
                                 download="Agrim_Billowria_AI_Engineer.pdf"
                                 className="border border-accent-primary bg-accent-primary/10 text-accent-primary px-6 py-3 text-[10px] md:text-xs font-bold uppercase tracking-[0.2em] hover:bg-accent-primary hover:text-bg-primary transition-all duration-300"
                             >
