@@ -13,13 +13,13 @@ export const Certificates = () => {
         {
             title: "Build Generative AI Apps and Solutions with No-Code Tools",
             issuer: "Udemy",
-            date: "Apr 2025",
+            date: "Sep 2025",
             link: `${import.meta.env.BASE_URL}CER/2nd.pdf`
         },
         {
             title: "Master Generative AI & Generative AI tools (ChatGPT & more)",
             issuer: "Udemy",
-            date: "Nov 2023",
+            date: "Sep 2025",
             link: `${import.meta.env.BASE_URL}CER/3rd.pdf`
         }
     ];
@@ -41,10 +41,10 @@ export const Certificates = () => {
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                     {certificates.map((cert, index) => (
                         <div key={index} className="group relative border border-bg-primary/20 bg-[#1A1A1A] overflow-hidden flex flex-col h-full hover:border-accent-primary/50 transition-colors duration-300">
-                            
+
                             {/* Decorative Tape */}
                             <div className="absolute -top-3 -right-6 w-24 h-8 bg-bg-primary/10 rotate-12 z-10 border-y border-bg-primary/15 mix-blend-difference"></div>
-                            
+
                             <div className="p-8 flex-grow flex flex-col relative z-20">
                                 <div className="flex justify-between items-start mb-8">
                                     <span className="text-xs font-bold font-mono text-accent-primary tracking-widest uppercase">
@@ -54,22 +54,22 @@ export const Certificates = () => {
                                         0{index + 1}
                                     </span>
                                 </div>
-                                
+
                                 <div className="min-h-[140px] md:min-h-[160px] flex flex-col justify-end mb-6">
                                     <h3 className="text-2xl md:text-3xl font-black uppercase tracking-tight leading-none text-bg-primary group-hover:text-accent-primary transition-colors duration-300">
                                         {cert.title}
                                     </h3>
                                 </div>
-                                
+
                                 <p className="text-bg-primary/60 font-bold uppercase tracking-widest text-sm border-t border-bg-primary/10 pt-4">
                                     {cert.issuer}
                                 </p>
                             </div>
 
                             {/* View Action */}
-                            <a 
-                                href={cert.link} 
-                                target="_blank" 
+                            <a
+                                href={cert.link}
+                                target="_blank"
                                 rel="noreferrer"
                                 className="w-full bg-bg-primary text-[#1A1A1A] uppercase font-black tracking-[0.2em] text-[10px] py-4 text-center hover:bg-accent-primary hover:text-bg-primary transition-colors duration-300"
                             >

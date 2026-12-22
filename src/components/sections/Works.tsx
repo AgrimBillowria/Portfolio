@@ -9,7 +9,7 @@ export const Projects = () => {
             name: "Donut App (INRDeals)",
             year: "2026",
             type: "ASTRO.JS & VIRTUAL MALL",
-            description: "Architected and built the official web platform for Donut App (donutapp.in) using Astro.js under INRDeals Pvt Ltd, aggregating 500+ stores into an ultra-fast zero-switching shopping experience.",
+            description: "Contributed to the Donut App web platform at INRDeals.",
             link: "https://donutapp.in",
             isImageBlock: false,
             isFeatured: true
@@ -21,9 +21,9 @@ export const Projects = () => {
         },
         {
             name: "Resume Classifier",
-            year: "2024",
+            year: "2025",
             type: "MACHINE LEARNING & AUTOMATION",
-            description: "Flask + scikit-learn app that screens resumes as IT / non-IT with a confidence score (TF-IDF + Random Forest, trained on 301 resumes), OCR for scanned PDFs, and an n8n webhook that routes each verdict onward.",
+            description: "Flask + scikit-learn app that screens resumes as IT / non-IT with a confidence score (TF-IDF + Random Forest, trained on 301 resumes), OCR for scanned PDFs, and an n8n webhook that routes each verdict onward. Demo is limited; the full backend is unavailable.",
             link: "https://resume-classifier.netlify.app/",
             isImageBlock: false
         },
@@ -33,17 +33,17 @@ export const Projects = () => {
             imageLabel: "Resume Classifier AI Interface"
         },
         {
-            name: "Telegram Meeting Scheduler",
-            year: "2025",
-            type: "n8n & AI AGENT",
-            description: "Message a Telegram bot in plain language and a Gemini-powered n8n agent parses the request into structured fields, books the meeting on Google Calendar, and replies with the link.",
-            link: "https://github.com/AgrimBillowria/-Meeting-Automation-System-with-n8n-Telegram-Bot",
+            name: "Cognitive Vision AI Assistant",
+            year: "2026",
+            type: "COMPUTER VISION & ACCESSIBILITY",
+            description: "A navigation assistant using YOLOv8 obstacle detection, distance estimation, and offline speech guidance. Image is a concept illustration.",
+            link: "https://github.com/AgrimBillowria/Blind-Project",
             isImageBlock: false
         },
         {
             isImageBlock: true,
-            imageSrc: `${import.meta.env.BASE_URL}projects/meeting_workflow.svg`,
-            imageLabel: "The n8n workflow from the repo",
+            imageSrc: `${import.meta.env.BASE_URL}projects/cognitive-vision-concept.png`,
+            imageLabel: "Concept illustration: wearable vision assistant",
             contain: true
         }
     ];
@@ -85,7 +85,7 @@ export const Projects = () => {
                                     <div className="w-[80%] h-[80%] border border-white/10 flex flex-col justify-between p-4 relative overflow-hidden">
                                         {/* Scanning line animation */}
                                         <div className="absolute top-0 left-0 right-0 h-1/3 bg-gradient-to-b from-transparent via-white/5 to-transparent animate-[scan_2s_ease-in-out_infinite]" />
-                                        
+
                                         <div className="flex justify-between items-start">
                                             <div className="w-16 h-2 bg-white/20 animate-pulse" />
                                             <div className="w-8 h-2 bg-accent-primary/40" />
@@ -110,9 +110,8 @@ export const Projects = () => {
                                     src={project.imageSrc}
                                     alt={project.imageLabel}
                                     onLoad={() => setLoadedImages((prev: Record<number, boolean>) => ({ ...prev, [index]: true }))}
-                                    className={`w-full h-full ${project.contain ? 'object-contain' : 'object-cover object-top'} transition-all duration-700 group-hover:scale-105 ${
-                                        loadedImages[index] ? 'opacity-100' : 'opacity-0'
-                                    }`}
+                                    className={`w-full h-full ${project.contain ? 'object-contain' : 'object-cover object-top'} transition-all duration-700 group-hover:scale-105 ${loadedImages[index] ? 'opacity-100' : 'opacity-0'
+                                        }`}
                                 />
                                 <div className="absolute inset-0 bg-black/10 md:bg-black/0 group-hover:bg-black/40 transition-all duration-500" />
                                 <div className="absolute bottom-0 left-0 right-0 flex items-end justify-between p-4 md:p-6 translate-y-0 md:translate-y-full group-hover:translate-y-0 transition-transform duration-300 ease-out bg-gradient-to-t from-black/60 to-transparent md:from-transparent">
@@ -121,6 +120,7 @@ export const Projects = () => {
                                     </span>
                                     <span className="text-white text-lg font-thin">↗</span>
                                 </div>
+                                {project.imageLabel === "Resume Classifier AI Interface" && <a href="https://github.com/AgrimBillowria/automated-it-resume-classifier-system-using-n8n-and-LLM" target="_blank" rel="noopener noreferrer" className="absolute top-4 right-4 z-20 bg-white px-3 py-2 text-xs font-bold uppercase text-black">Source code ↗</a>}
                             </div>
                         ) : (
                             <a

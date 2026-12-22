@@ -6,15 +6,15 @@ export const Experience = () => {
     const experiences = [
         {
             company: "INRDeals PVT Limited",
-            role: "Full-Stack & Automation Engineering Intern",
+            role: "Software Developer Intern",
             location: "India · Remote / On-site",
-            period: "2025 – 2026",
+            period: "Jun–Jul 2026",
             description:
-                "Engineered core digital products and internal operational automation systems to accelerate campaign management and merchant deals publishing.",
+                "Hired as a Software Developer Intern, I took the lead on automation at the company, creating automations that reduced time spent on manual work. I also demonstrated my agentic AI and AI orchestration skills.",
             highlights: [
                 {
                     title: "Donut App Web Platform (donutapp.in)",
-                    desc: "Architected and engineered the official web platform for Donut App using Astro.js—delivering an ultra-fast 'Virtual Mall' platform aggregating 500+ stores into a zero-switching user experience.",
+                    desc: "Contributed to the Donut App web platform.",
                     link: "https://donutapp.in"
                 },
                 {

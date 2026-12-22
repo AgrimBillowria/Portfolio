@@ -192,7 +192,7 @@ export const About = () => {
 
                             <p className="text-base md:text-lg lg:text-xl leading-[1.6] md:leading-[1.7] font-medium text-bg-primary/80 max-w-xl text-left text-pretty">
                                 I'm <span className="text-bg-primary font-bold">Agrim Billowria</span>, a B.Tech CSE (AI &amp; ML) student at Lovely Professional University, graduating in 2027.
-                                At INRDeals I built the Donut App web platform in Astro.js and{" "}
+                                At INRDeals I contributed to the Donut App web platform in Astro.js and{" "}
                                 <span className="text-accent-primary font-bold">shipped features to its Android and iOS apps.</span>{" "}
                                 Outside work I build n8n + LLM automations, like a Telegram bot that books my meetings, and I use Claude Code and Codex to ship faster.
                             </p>
@@ -200,27 +200,27 @@ export const About = () => {
 
                         {/* Actions & Availability */}
                         <div className="flex flex-col sm:flex-row items-start sm:items-center gap-6 sm:gap-8 border-t border-bg-primary/10 pt-6">
-                            <a 
-                                href={`${import.meta.env.BASE_URL}CV/Agrim_Billowria_CV.pdf`} 
+                            <a
+                                href={`${import.meta.env.BASE_URL}CV/Agrim_Billowria_CV.pdf`}
                                 download="Agrim_Billowria_AI_Engineer.pdf"
                                 className="border border-accent-primary bg-accent-primary/10 text-accent-primary px-6 py-3 text-[10px] md:text-xs font-bold uppercase tracking-[0.2em] hover:bg-accent-primary hover:text-bg-primary transition-all duration-300"
                             >
                                 Download CV ↓
                             </a>
-                            
+
                             {/* Availability indicator */}
-                        <div className="flex items-center gap-3">
-                            <span className="relative flex h-2 w-2 flex-shrink-0">
-                                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-accent-primary opacity-75"></span>
-                                <span className="relative inline-flex rounded-full h-2 w-2 bg-accent-primary"></span>
-                            </span>
-                            <span className="text-[9px] md:text-[10px] font-bold tracking-[0.2em] uppercase text-bg-primary/40">
-                                Based in India (+91) · Remote Worldwide
-                            </span>
+                            <div className="flex items-center gap-3">
+                                <span className="relative flex h-2 w-2 flex-shrink-0">
+                                    <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-accent-primary opacity-75"></span>
+                                    <span className="relative inline-flex rounded-full h-2 w-2 bg-accent-primary"></span>
+                                </span>
+                                <span className="text-[9px] md:text-[10px] font-bold tracking-[0.2em] uppercase text-bg-primary/40">
+                                    Based in India (+91) · Remote Worldwide
+                                </span>
+                            </div>
                         </div>
                     </div>
                 </div>
-            </div>
 
                 {/* Stats Grid — 2 cols on mobile, 4 on md+ */}
                 <div className="w-full grid grid-cols-2 md:grid-cols-4 border-b border-bg-primary/10">
